@@ -1,3 +1,8 @@
+# State of IETF protocols and PQC
+
+The following is an informal, unofficial list of the IETF protocols that support post-quantum cryptography (PQC).
+It is maintained by the members of the mailing list at [pqc@ietf.org](https://mailarchive.ietf.org/arch/browse/pqc/).
+
 _Statuses last checked against the IETF Datatracker on 2026-11-10._
 
 # Protocol-independent algorithm or cryptography specifications
